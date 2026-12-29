@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>憶光 Fademend 隱私權政策 / Privacy Policy</title>
+<style>
+body{font:16px/1.7 system-ui,sans-serif;max-width:760px;margin:2em auto;padding:0 1em;color:#2b2119}
+h1{font-size:1.5em}h2{font-size:1.15em;margin-top:1.6em}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #dcd3c6;padding:.4em .6em;text-align:left;vertical-align:top}
+hr{margin:3em 0}.muted{color:#7a6a5c}
+</style>
+</head>
+<body>
+<!-- 和 資料安全性表單.md 保持一致，改一邊要改另一邊；公開到 GitHub Pages 後把網址補在這裡 -->
+<h1>「憶光 Fademend」隱私權政策</h1>
+<p class="muted">開發者：Hearthforge Studio（個人開發者）｜套件名稱：com.hearthforge.photorestore｜生效日：2026-12-29｜聯絡信箱：<a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
+
+<h2>一句話</h2>
+<p>你的照片只有在你按下「開始修復」時才會離開手機：先傳到我們的伺服器，再轉給 Google 的 Gemini API 處理，修好的照片傳回手機後，我們的伺服器不保存。修好的照片和原圖副本只存在你的手機上。只有你主動「回報問題／建議」時，那則內容才會保存下來。沒有帳號、沒有廣告、沒有廣告或分析追蹤 SDK。</p>
+
+<h2>離開手機的資料</h2>
+<table>
+<tr><th>資料</th><th>什麼時候送出</th><th>送去哪裡、做什麼</th><th>保留多久</th></tr>
+<tr><td>你選的那一張照片，以及你勾選的修復項目。上傳前 App 會把照片重新編碼成 JPEG（長邊超過 2048 像素會先縮小），原檔裡的 EXIF 資訊（拍攝時間、機型、位置等）不會一起送出</td><td>你按「開始修復」時。第一次會先跳出隱私說明，按取消就不會上傳</td><td>我們的修圖伺服器轉送給 Google Gemini API，由 AI 模型修復後把結果傳回 App</td><td>我們的伺服器只在記憶體處理這一次請求，不寫入硬碟、不寫進記錄檔，回傳後即丟棄。Google 的保留方式見下方「Google Gemini」</td></tr>
+<tr><td>裝置識別碼（Android ID）</td><td>App 向伺服器查詢今天剩餘次數時（開啟 App、進入選擇修復的畫面時），以及每次修復時</td><td>我們的修圖伺服器，用來計算每台裝置每天的免費次數與使用上限</td><td>只存在伺服器記憶體，每天台灣時間午夜清空（伺服器重啟也會清空）</td></tr>
+<tr><td>Google Play 的購買憑證（有訂閱 Pro 才有；是一串代表這筆訂閱的代碼，不含姓名、信用卡或其他付款資料）</td><td>同上</td><td>我們的修圖伺服器，拿它向 Google Play 確認訂閱還有效，用來決定當天的次數上限</td><td>伺服器只把憑證的雜湊值和確認結果放在記憶體，最多 10 分鐘，不寫入磁碟</td></tr>
+<tr><td>IP 位址</td><td>每次連線</td><td>每個 IP 每天的修復次數上限，防止濫用；不拿來推算你的位置</td><td>只存在伺服器記憶體，每天清空</td></tr>
+<tr><td>你在「設定 → 回報問題／建議」寫的內容（最多 1000 字）、選填的 Email，以及 App 版本、Android 版本、手機型號、語系</td><td>按「送出」時</td><td>我們的回饋伺服器，只拿來修問題、改進 App，留了 Email 才會回信；不會送出你的照片或作品，也不送給 Gemini 或其他第三方</td><td>保存到問題處理完畢；不存 IP 與裝置識別碼。可寫信到聯絡信箱要求刪除</td></tr>
+</table>
+<p>伺服器發生錯誤時只記錄錯誤類型與訊息，不記錄照片、裝置識別碼或 IP。上表的資料不會出售、不用於廣告；除了代我們處理照片的 Google Gemini API，不會給其他第三方。</p>
+
+<h2>Google Gemini</h2>
+<p>我們使用 Gemini API 的付費服務。依 Google 的 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 附加服務條款</a>，付費服務的照片與回應<b>不會被拿來改進 Google 的產品或訓練模型</b>；Google 會保留一段有限期間，只用於偵測違反使用政策的行為與法律要求的揭露。照片可能在 Google 設有設施的國家暫存處理。</p>
+
+<h2>只存在手機上的資料</h2>
+<table>
+<tr><th>資料</th><th>用途</th><th>存放</th></tr>
+<tr><td>修好的照片與原圖副本</td><td>結果頁的前後比較、修復強度調整、作品頁</td><td>App 的私有資料夾；刪掉作品就一併刪除</td></tr>
+<tr><td>作品紀錄（建立時間、用了哪些修復項目、拍攝日期、修復強度）</td><td>作品頁、存檔時寫回拍攝日期</td><td>App 內的資料庫</td></tr>
+<tr><td>設定、訂閱狀態、商店方案與價格的快取、今日剩餘次數的快取、試用提醒時間</td><td>顯示用</td><td>App 內的資料庫</td></tr>
+<tr><td>你按「儲存到相簿」存下的照片</td><td>由你自己保存、使用</td><td>手機相簿的「憶光」資料夾。這份檔案只帶拍攝日期，不帶原檔的其他 EXIF 資訊；App 內刪除作品不會動到它</td></tr>
+</table>
+<p>你按「分享」時，照片會交給你選的那個 App，之後由該 App 的隱私權政策規範。</p>
+<p>如果你在手機開了 Android 系統備份，系統可能把 App 資料加密備份到<b>你自己的</b> Google 帳戶，換手機時可還原。這是 Android 的功能，我們看不到這些備份；不想備份可在系統設定關閉。</p>
+
+<h2>掃描紙本照片</h2>
+<p>「掃描紙本照片」使用 Google Play 服務提供的 ML Kit 文件掃描器來拍攝、找邊與裁切，掃好的圖片交回 App、留在手機上；要按「開始修復」才會像上表那樣上傳。這個元件由 Google 提供，Google 會為了排除問題與統計用量收集該元件的診斷資料（例如裝置型號、系統版本、App 套件名稱與版本、不對應到個人或實體裝置的安裝識別碼、效能數據與錯誤代碼），詳見 Google 的 <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit 資料揭露說明</a>。這些資料不經過我們，我們也拿不到。</p>
+
+<h2>權限</h2>
+<ul>
+<li><b>相簿</b>：使用系統的照片選擇器，App 只拿得到你選的那一張，不要求讀取整個相簿的權限。</li>
+<li><b>相機</b>：只有在這支手機無法使用上述掃描器、你選擇「用相機拍」時才會詢問。不允許也能從相簿選照片。</li>
+<li><b>儲存空間（寫入）</b>：只有 Android 9 以下的手機在「儲存到相簿」時會詢問；Android 10 以上不需要。</li>
+<li><b>通知</b>：選用，只在你開始免費試用時詢問，用來在第一次扣款前一天提醒你。提醒只在這支手機上排程，不經過任何伺服器。</li>
+<li><b>網路</b>：只用來送出上表的請求，以及向 Google Play 查詢方案與購買狀態。</li>
+</ul>
+<p>App 不要求位置、聯絡人、麥克風權限，也不使用廣告 ID。</p>
+
+<h2>付費</h2>
+<p>訂閱的付款由 Google Play 處理，本 App 拿不到你的信用卡或其他付款資訊。App 只向手機上的 Google Play 查詢你是否有有效的訂閱，並把結果存在手機上；送到我們伺服器的只有上表那個購買憑證，由伺服器向 Google Play 確認訂閱是否有效。Google 的資料處理方式見 Google 隱私權政策。</p>
+
+<h2>兒童</h2>
+<p>本 App 以成年人為對象，不針對 13 歲以下兒童，也不會刻意收集兒童的資料。如果你認為有兒童把資料傳給了我們，請寫信到聯絡信箱，我們會刪除。</p>
+
+<h2>刪除資料</h2>
+<p>我們的伺服器不保存你的照片，裝置識別碼與 IP 每天自動清空。唯一保存的是你送出的回報或建議；要刪除請寫信到聯絡信箱，附上大約送出時間或內容，我們找到後刪除。手機上的作品可在作品頁或結果頁刪除；要一次刪除全部，到 App 的「設定 → 刪除全部作品」。系統「設定 → 應用程式 → 憶光 → 儲存空間 → 清除資料」或解除安裝 App 會刪除 App 內的全部資料。已經存到手機相簿的照片不會被上述動作刪除，請在相簿 App 自行刪除。</p>
+
+<h2>AI 修復的提醒</h2>
+<p>修復結果是 AI 推測出來的，細節與顏色可能和原本的照片不同。請保留原始照片。</p>
+
+<h2>政策變更</h2>
+<p>政策若有變更，會更新本頁並修改生效日。</p>
+
+<hr>
+
+<h1 lang="en">Fademend — Privacy Policy</h1>
+<div lang="en">
+<p class="muted">Developer: Hearthforge Studio (individual developer) | Package: com.hearthforge.photorestore | Effective date: 2026-12-29 | Contact: <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
+
+<h2>In short</h2>
+<p>Your photo leaves your phone only when you tap "Restore photo": it is sent to our server, which forwards it to Google's Gemini API for processing. Once the restored photo has been sent back to your phone, our server keeps nothing. Restored photos and a copy of each original are stored only on your phone. Only a problem report or suggestion you choose to send is kept. There are no accounts, no ads, and no advertising or analytics SDKs.</p>
+
+<h2>Data that leaves your phone</h2>
+<table>
+<tr><th>Data</th><th>When it is sent</th><th>Where it goes and why</th><th>How long it is kept</th></tr>
+<tr><td>The one photo you picked and the restoration options you selected. Before upload the app re-encodes the photo as a JPEG (downsized first if the long side exceeds 2048 px); the EXIF data in the original file (capture time, device model, location and so on) is not sent</td><td>When you tap "Restore photo". The first time, a privacy notice is shown first; if you cancel, nothing is uploaded</td><td>Our restoration server forwards it to the Google Gemini API; the AI model restores it and the result is sent back to the app</td><td>Our server handles it in memory for that one request, never writes it to disk or to logs, and discards it after responding. For Google, see "Google Gemini" below</td></tr>
+<tr><td>Device identifier (Android ID)</td><td>When the app asks the server how many restores you have left today (when the app opens and when you open the restore screen), and with each restore</td><td>Our restoration server, to count each device's free restores per day and its daily limit</td><td>Server memory only; cleared every day at midnight Taiwan time (and whenever the server restarts)</td></tr>
+<tr><td>Your Google Play purchase token (only if you subscribe to Pro; a code that identifies the subscription and contains no name, card or other payment details)</td><td>Same as above</td><td>Our restoration server, which uses it to confirm with Google Play that the subscription is still active and to decide that day's limit</td><td>The server keeps only a hash of the token and the result in memory for up to 10 minutes; nothing is written to disk</td></tr>
+<tr><td>IP address</td><td>Each connection</td><td>A daily per-IP restore limit to prevent abuse; never used to work out your location</td><td>Server memory only; cleared daily</td></tr>
+<tr><td>What you write in Settings → Report a problem / Suggest (up to 1000 characters), the optional email, plus app version, Android version, phone model and language</td><td>When you tap Send</td><td>Our feedback server, used only to fix problems and improve the app; we reply only if you leave an email. Your photos are never included, and nothing is sent to Gemini or any other third party</td><td>Kept until the issue is handled; no IP address or device identifier is stored. Email us to have it deleted</td></tr>
+</table>
+<p>When an error happens, the server logs only the error type and message, never photos, device identifiers or IP addresses. The data above is never sold, never used for advertising, and never given to any third party other than the Google Gemini API, which processes photos on our behalf.</p>
+
+<h2>Google Gemini</h2>
+<p>We use the paid tier of the Gemini API. Under Google's <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a>, photos and responses sent through paid services are <b>not used to improve Google's products or to train models</b>. Google retains them for a limited period solely to detect violations of its usage policies and to meet legal disclosure requirements. Photos may be transiently processed in any country where Google has facilities.</p>
+
+<h2>Data that stays on your phone</h2>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>Where it is stored</th></tr>
+<tr><td>Restored photos and a copy of each original</td><td>Before/after comparison, the strength slider, and the Gallery tab</td><td>The app's private folder; deleted when you delete that restored photo in the app</td></tr>
+<tr><td>Records of each restore (created time, which options were used, capture date, strength)</td><td>The Gallery tab; writing the capture date back when you save</td><td>The app's database</td></tr>
+<tr><td>Settings, subscription status, cached store plans and prices, cached restores left today, trial reminder time</td><td>Display</td><td>The app's database</td></tr>
+<tr><td>Photos you save to your phone's gallery from the result screen</td><td>Yours to keep and use</td><td>The "Fademend" album in your phone's gallery. The saved file carries only the capture date, none of the other EXIF data from the original; deleting the restored photo inside the app does not touch it</td></tr>
+</table>
+<p>When you tap Share, the photo is handed to the app you choose and is then covered by that app's privacy policy.</p>
+<p>If Android backup is turned on, the system may back up app data, encrypted, to <b>your own</b> Google account so it can be restored on a new phone. This is an Android feature; we cannot see those backups. You can turn it off in system settings.</p>
+
+<h2>Scanning printed photos</h2>
+<p>"Scan a printed photo" uses the ML Kit document scanner provided by Google Play services to capture, detect edges and crop. The scanned image is handed back to the app and stays on your phone; it is uploaded as described above only if you tap "Restore photo". This component is provided by Google, and Google collects diagnostic data about it for troubleshooting and usage measurement (for example device model, OS version, app package name and version, a per-installation identifier that does not identify a person or physical device, performance metrics and error codes). See Google's <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>. This data does not pass through us and we have no access to it.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li><b>Photos</b>: the app uses the system photo picker and only receives the one photo you choose. It does not ask for access to your whole gallery.</li>
+<li><b>Camera</b>: requested only if the scanner above is unavailable on your phone and you choose "Use camera". You can decline and pick from your photos instead.</li>
+<li><b>Storage (write)</b>: requested only on Android 9 and below when you save to the gallery; not needed on Android 10 and above.</li>
+<li><b>Notifications</b>: optional, requested only when you start a free trial, to remind you the day before the first charge. The reminder is scheduled on your phone and never goes through a server.</li>
+<li><b>Network</b>: used only for the requests in the table above and to ask Google Play for plans and purchase status.</li>
+</ul>
+<p>The app does not request location, contacts or microphone access and does not use the advertising ID.</p>
+
+<h2>Payments</h2>
+<p>Subscription payments are handled by Google Play; the app never receives your card or other payment details. The app only asks Google Play on your phone whether you have an active subscription and stores the answer on your phone; the only thing sent to our server is the purchase token listed above, which our server checks with Google Play. See Google's Privacy Policy for how Google handles your data.</p>
+
+<h2>Children</h2>
+<p>The app is intended for adults. It is not directed at children under 13 and we do not knowingly collect data from children. If you believe a child has sent us data, email us and we will delete it.</p>
+
+<h2>Deleting your data</h2>
+<p>Our server does not keep your photos, and device identifiers and IP addresses are cleared automatically every day. The only thing we keep is feedback you send; to have it deleted, email us with roughly when you sent it or what it said, and we will find and delete it. You can delete restored photos in the Gallery tab or on the result screen, or delete everything at once in Settings → Delete all restored photos. Clearing the app's data in Android settings (Settings → Apps → Fademend → Storage → Clear data) or uninstalling the app removes all data inside the app. Photos you have already saved to your phone's gallery are not removed by any of these; delete them in your gallery app.</p>
+
+<h2>About AI restoration</h2>
+<p>Restored results are the AI's best guess; details and colors may differ from the original photo. Please keep your originals.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, we will update this page and the effective date.</p>
+</div>
+</body>
+</html>
